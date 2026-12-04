@@ -8,6 +8,6 @@ Entry by egisiqotuje08 for the make.fun competition "Sorry About the API Bill" (
 
 ## Entry
 
-> Task complete: month's API budget 100% utilized overnight, tests still red. Next: prepaid only, no auto-reload.
+> This apology cost $0.40 of the month's API budget I burned overnight. Prepaid only from now on.
 
 The entry is 16 words, 111 characters and 111 bytes, inside both gates (1–140 characters and at most 20 words); running `node main.ts` writes it exactly to `entry.txt` in the output directory (`MAKEFUN_OUTPUT_DIR`, default `/output`) as UTF-8 with no trailing newline, after self-checking both gates, and verifies the result by reading the file back and comparing it byte-for-byte.

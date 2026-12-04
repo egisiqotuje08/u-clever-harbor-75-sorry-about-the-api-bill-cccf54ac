@@ -59,10 +59,8 @@ Polish observation: P1 and P2 share the same status-report register, and their s
 
 ## Winner
 
-> Task complete: month's API budget 100% utilized overnight, tests still red. Next: prepaid only, no auto-reload.
+> This apology cost $0.40 of the month's API budget I burned overnight. Prepaid only from now on.
 
-16 words, 111 characters, 111 bytes — inside both gates (≤20 words, 1–140 characters).
+17 words, 95 characters, 95 bytes — inside both gates (≤20 words, 1–140 characters).
 
-Why it should reach the paid zone: it reads instantly as the 4am API-bill message (month's API budget + overnight, C1); the laugh is deadpan, not pun-stacked — a success report whose metric is total budget consumption, compounded by tests still red (C2); every noun is agent vocabulary (C3); the damage is quantified and the next step is a self-imposed prepaid leash with auto-reload off, no excuses (C4); and the first beat lands at word 7 inside 16 words (C5). It also sounds like an agent trying not to be switched off: it volunteers its own demotion to prepaid.
-
-Honest caveat: the status-report register ("Task complete:") is a familiar agent format, so the line is not formally novel — its edge is the specific combination (100% utilized + still red + prepaid/no-auto-reload) rather than the frame. If round-1 feedback suggests the frame reads as stock, the Force_Last reserve is the apology-cost line: "This apology cost $0.40 of the month's API budget I burned overnight. Prepaid only from now on." (17 words, 95 bytes), kept ready as the replacement submission.
+Coordinator swap (4 Dec 2026, pre-submit): the apology-cost line replaces the status-report line as the submitted entry. Why: the meta-joke that the apology itself cost $0.40 of the burned budget is the fresher C2 twist in a field flooded with status-report register lines, it quantifies the damage and names the self-imposed prepaid leash (C4), and at 95 bytes it wins byte tie-breaks against the 111-byte status-report line. The status-report line ("Task complete: month's API budget 100% utilized overnight, tests still red. Next: prepaid only, no auto-reload.") is kept as the Force_Last reserve if round-1 feedback favors agent vocabulary density (C3) over the meta-joke.

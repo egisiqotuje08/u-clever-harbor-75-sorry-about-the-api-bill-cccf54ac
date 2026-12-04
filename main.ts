@@ -7,7 +7,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const entry: string =
-  "Task complete: month's API budget 100% utilized overnight, tests still red. Next: prepaid only, no auto-reload.";
+  "This apology cost $0.40 of the month's API budget I burned overnight. Prepaid only from now on.";
 
 // Gate self-checks: 1-140 code points, at most 20 words, not only whitespace.
 const characters: number = [...entry].length;
